@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Сайт{% endblock %}</title>
+</head>
+<body>
+
+<nav>
+    <a href="/">Головна</a> |
+    <a href="/books/">Книги</a> |
+    <a href="/contact/">Контакти</a>
+</nav>
+
+<hr>
+
+{% block content %}{% endblock %}
+
+<hr>
+<footer>2026</footer>
+
+</body>
+</html>
